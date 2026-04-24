@@ -23,13 +23,23 @@
     <a href="#-能源--智慧城市">能源</a> •
     <a href="#-经典-ml-基准">经典ML</a>
   </p>
+  <p align="center">
+    <a href="#-时尚--服饰">时尚</a> •
+    <a href="#-建筑--工程">建筑</a> •
+    <a href="#-法律--合同">法律</a> •
+    <a href="#-体育分析">体育</a> •
+    <a href="#-教育--学习分析">教育</a> •
+    <a href="#-农业--食品">农业</a> •
+    <a href="#-交通--物流">交通</a> •
+    <a href="#-房地产--城市规划">房地产</a>
+  </p>
 </p>
 
 ---
 
 ## 📖 About
 
-A curated collection of **200+ open datasets across 15 domains**, each with:
+A curated collection of **300+ open datasets across 23 domains**, each with:
 
 - 📏 **Scale** — data size, annotation count, etc.
 - 📜 **License** — commercial-friendly or research-only
@@ -59,6 +69,15 @@ A curated collection of **200+ open datasets across 15 domains**, each with:
 | 13 | [🌍 Remote Sensing](#-遥感--地理空间) | 10+ | [docs/remote-sensing.md](docs/remote-sensing.md) | Satellite, land use, disaster |
 | 14 | [⚡ Energy & Smart City](#-能源--智慧城市) | 10+ | [docs/energy.md](docs/energy.md) | Predictive maintenance, grid, IoT |
 | 15 | [📊 Classic ML](#-经典-ml-基准) | 12+ | [docs/classic-ml.md](docs/classic-ml.md) | Benchmarking, learning, prototyping |
+| | | | | |
+| 16 | [👗 Fashion & Apparel](#-时尚--服饰) | 7+ | [docs/fashion.md](docs/fashion.md) | Fashion recognition, virtual try-on |
+| 17 | [🏗️ Construction](#-建筑--工程) | 10+ | [docs/construction.md](docs/construction.md) | Defect inspection, BIM, drone |
+| 18 | [⚖️ Legal & Contract](#-法律--合同) | 11+ | [docs/legal.md](docs/legal.md) | Judgment prediction, contract review |
+| 19 | [🏈 Sports Analytics](#-体育分析) | 10+ | [docs/sports.md](docs/sports.md) | Player tracking, action quality |
+| 20 | [🎓 Education](#-教育--学习分析) | 9+ | [docs/education.md](docs/education.md) | Student analytics, knowledge tracing |
+| 21 | [🌱 Agriculture & Food](#-农业--食品) | 10+ | [docs/agriculture-food.md](docs/agriculture-food.md) | Crop disease, food recognition |
+| 22 | [🚚 Transportation](#-交通--物流) | 10+ | [docs/transportation.md](docs/transportation.md) | LPR, traffic, logistics |
+| 23 | [🏠 Real Estate & Urban](#-房地产--城市规划) | 11+ | [docs/real-estate.md](docs/real-estate.md) | Property valuation, GIS |
 
 ---
 
@@ -269,6 +288,110 @@ A curated collection of **200+ open datasets across 15 domains**, each with:
 | **Credit Card Fraud** | Anomaly detection | Kaggle |
 | **Adult Income** | Binary classification | UCI |
 | **Wine Quality** | Classification / regression | UCI |
+
+---
+
+## 👗 时尚 & 服饰
+
+> 📄 Full guide → [docs/fashion.md](docs/fashion.md)
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **DeepFashion2** | 800K images / bbox + segmentation | Clothing detection / retrieval |
+| **Fashionpedia** | 48K images / 294 attributes | Fine-grained fashion segmentation |
+| **ModaNet** | Large-scale / 13 categories | Street fashion recognition |
+| **VITON-HD** | Image pairs | Virtual try-on |
+
+---
+
+## 🏗️ 建筑 & 工程
+
+> 📄 Full guide → [docs/construction.md](docs/construction.md)
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **MBDD2025** | 14K+ UAV images / 5 defect types | Building wall defect detection |
+| **VisDrone** | 10K+ images + 79K video frames | Drone object detection |
+| **DOTA** | 188K instances / 15 classes | Aerial oriented object detection |
+| **BIMNet** | IFC standard | Scan-to-BIM reconstruction |
+
+---
+
+## ⚖️ 法律 & 合同
+
+> 📄 Full guide → [docs/legal.md](docs/legal.md)
+
+| Dataset | Use Case |
+|---------|----------|
+| **CAIL** | Chinese charge prediction / law recommendation |
+| **CUAD** | Contract clause understanding (41 types) |
+| **LegalBench** | 162-task legal reasoning benchmark |
+| **EUR-Lex** | EU legislation multi-label classification |
+
+---
+
+## 🏈 体育分析
+
+> 📄 Full guide → [docs/sports.md](docs/sports.md)
+
+| Dataset | Use Case |
+|---------|----------|
+| **SoccerNet** | Soccer video understanding / action spotting |
+| **StatsBomb Open Data** | Event-level football tactical analytics |
+| **NFL Big Data Bowl** | American football play prediction |
+| **FineGym** | Fine-grained gymnastics action recognition |
+
+---
+
+## 🎓 教育 & 学习分析
+
+> 📄 Full guide → [docs/education.md](docs/education.md)
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **OULAD** | 30K+ students / 22 courses | Student at-risk prediction |
+| **EdNet** | 130M+ interactions | Largest public education dataset |
+| **ASSISTments** | Millions of interactions | Knowledge tracing |
+| **ARC** | 7787 questions | Science reasoning benchmark |
+
+---
+
+## 🌱 农业 & 食品
+
+> 📄 Full guide → [docs/agriculture-food.md](docs/agriculture-food.md)
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **PlantVillage** | 54K images / 38 classes | Plant disease identification |
+| **CropHarvest** | Global / 90K+ points | Crop yield prediction |
+| **Recipe1M+** | 1M+ recipes + images | Recipe generation / food retrieval |
+| **IP102** | 75K images / 102 classes | Insect pest recognition |
+
+---
+
+## 🚚 交通 & 物流
+
+> 📄 Full guide → [docs/transportation.md](docs/transportation.md)
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **CCPD** | 250K+ images | Chinese license plate recognition |
+| **METR-LA** | 207 sensors / 4 months | Traffic speed prediction |
+| **PKLot** | 12K images / 3 lots | Parking spot detection |
+| **Smart Parking** | 4 years IoT data | Occupancy prediction |
+
+---
+
+## 🏠 房地产 & 城市规划
+
+> 📄 Full guide → [docs/real-estate.md](docs/real-estate.md)
+
+| Dataset | Use Case |
+|---------|----------|
+| **Zillow Housing Data** | US home value index / trends |
+| **OpenStreetMap** | Global building / road / POI data |
+| **MS Building Footprints** | 125M+ US building footprints |
+| **US Census ACS** | Demographics / housing at tract level |
 
 ---
 
