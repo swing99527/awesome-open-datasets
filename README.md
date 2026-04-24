@@ -1,10 +1,10 @@
 <p align="center">
   <h1 align="center">🐟 Awesome Open Datasets</h1>
   <p align="center">
-    <strong>高价值、可下载、具有商业潜力的开源数据集精选指南</strong>
+    <strong>精选高质量、可下载的开源数据集合集</strong>
   </p>
   <p align="center">
-    <em>A curated collection of high-value, downloadable open datasets with commercial potential</em>
+    <em>A curated list of high-quality, downloadable open datasets for ML/AI/Data Science</em>
   </p>
   <p align="center">
     <a href="#-计算机视觉">CV</a> •
@@ -27,330 +27,289 @@
 
 ---
 
-## 📖 关于本项目
+## 📖 About
 
-本仓库系统性整理了 **15 个技术方向、200+ 个高价值开源数据集**，每个数据集都附带：
+A curated collection of **200+ open datasets across 15 domains**, each with:
 
-- 🏷️ **商业价值评级**（⭐~⭐⭐⭐⭐⭐）
-- 📏 **规模信息**（数据量、标注数等）
-- 📜 **许可证信息**（是否可商用）
-- 🔗 **直接下载链接**
-- 💡 **适用场景与落地建议**
+- 📏 **Scale** — data size, annotation count, etc.
+- 📜 **License** — commercial-friendly or research-only
+- 🔗 **Download links** — direct access
+- 💡 **Use cases** — typical applications
 
-> **不含 LLM 预训练/微调数据集**，专注于有实际工程和商业落地价值的数据资源。
-
-### 商业价值评级标准
-
-| 评级 | 含义 |
-|------|------|
-| ⭐⭐⭐⭐⭐ | 直接支撑千万级以上商业场景，行业必备 |
-| ⭐⭐⭐⭐ | 高商业价值，可直接用于产品研发 |
-| ⭐⭐⭐ | 中等价值，适合原型验证和研究 |
-| ⭐⭐ | 学术价值为主，间接商业用途 |
-| ⭐ | 入门学习和教学 |
+> Excludes LLM pre-training / fine-tuning datasets. Focused on practical, task-specific data resources.
 
 ---
 
-## 🗺️ 导航目录
+## 🗺️ Table of Contents
 
-| # | 方向 | 数据集数 | 详细文档 | 核心商业场景 |
-|---|------|---------|---------|-------------|
-| 1 | [👁️ 计算机视觉](#-计算机视觉) | 20+ | [docs/cv.md](docs/cv.md) | 安防监控、零售分析、内容审核 |
-| 2 | [🚗 自动驾驶 & 3D](#-自动驾驶--3d) | 15+ | [docs/autonomous-driving.md](docs/autonomous-driving.md) | 自动驾驶、机器人导航、数字孪生 |
-| 3 | [🤖 机器人 & 强化学习](#-机器人--强化学习) | 10+ | [docs/robotics.md](docs/robotics.md) | 工业机器人、仓储物流 |
-| 4 | [🏭 工业检测 & 制造](#-工业检测--制造) | 15+ | [docs/industrial.md](docs/industrial.md) | 质量检测、缺陷识别、智能制造 |
-| 5 | [🏥 医疗健康 & 生物信息](#-医疗健康--生物信息) | 18+ | [docs/medical.md](docs/medical.md) | 医学影像AI、药物研发、精准医疗 |
-| 6 | [💰 金融 & 风控](#-金融--风控) | 12+ | [docs/finance.md](docs/finance.md) | 反欺诈、信用评估、量化交易 |
-| 7 | [🔊 语音 & 音频](#-语音--音频) | 12+ | [docs/speech-audio.md](docs/speech-audio.md) | 语音助手、智能客服、音频内容分析 |
-| 8 | [📝 NLP 任务](#-nlp-任务) | 12+ | [docs/nlp.md](docs/nlp.md) | 舆情分析、内容分类、信息抽取 |
-| 9 | [🛒 推荐系统 & 图网络](#-推荐系统--图网络) | 12+ | [docs/recommendation.md](docs/recommendation.md) | 电商推荐、社交网络、知识图谱 |
-| 10 | [⏱️ 时间序列 & 异常检测](#-时间序列--异常检测) | 15+ | [docs/timeseries.md](docs/timeseries.md) | 预测性维护、容量规划、故障预警 |
-| 11 | [🛍️ 零售 & 电商](#-零售--电商) | 10+ | [docs/retail.md](docs/retail.md) | 需求预测、客户分析、供应链 |
-| 12 | [📄 OCR & 文档理解](#-ocr--文档理解) | 12+ | [docs/ocr.md](docs/ocr.md) | 票据识别、合同解析、档案数字化 |
-| 13 | [🌍 遥感 & 地理空间](#-遥感--地理空间) | 10+ | [docs/remote-sensing.md](docs/remote-sensing.md) | 城市规划、农业监测、灾害预警 |
-| 14 | [⚡ 能源 & 智慧城市](#-能源--智慧城市) | 10+ | [docs/energy.md](docs/energy.md) | 电力调度、设备维护、碳排放 |
-| 15 | [📊 经典 ML 基准](#-经典-ml-基准) | 12+ | [docs/classic-ml.md](docs/classic-ml.md) | 教学培训、算法验证、快速原型 |
+| # | Domain | Count | Guide | Typical Use Cases |
+|---|--------|-------|-------|-------------------|
+| 1 | [👁️ Computer Vision](#-计算机视觉) | 20+ | [docs/cv.md](docs/cv.md) | Detection, segmentation, face, action |
+| 2 | [🚗 Autonomous Driving & 3D](#-自动驾驶--3d) | 15+ | [docs/autonomous-driving.md](docs/autonomous-driving.md) | Perception, point cloud, SLAM |
+| 3 | [🤖 Robotics & RL](#-机器人--强化学习) | 10+ | [docs/robotics.md](docs/robotics.md) | Manipulation, navigation, policy |
+| 4 | [🏭 Industrial Inspection](#-工业检测--制造) | 15+ | [docs/industrial.md](docs/industrial.md) | Defect detection, anomaly, QC |
+| 5 | [🏥 Medical & Bio](#-医疗健康--生物信息) | 18+ | [docs/medical.md](docs/medical.md) | Imaging, genomics, clinical |
+| 6 | [💰 Finance & Risk](#-金融--风控) | 12+ | [docs/finance.md](docs/finance.md) | Fraud, credit, quantitative |
+| 7 | [🔊 Speech & Audio](#-语音--音频) | 12+ | [docs/speech-audio.md](docs/speech-audio.md) | ASR, audio events, speaker ID |
+| 8 | [📝 NLP Tasks](#-nlp-任务) | 12+ | [docs/nlp.md](docs/nlp.md) | Sentiment, classification, QA, NER |
+| 9 | [🛒 RecSys & Graphs](#-推荐系统--图网络) | 12+ | [docs/recommendation.md](docs/recommendation.md) | Recommendation, knowledge graph, GNN |
+| 10 | [⏱️ Time Series](#-时间序列--异常检测) | 15+ | [docs/timeseries.md](docs/timeseries.md) | Forecasting, anomaly detection, RUL |
+| 11 | [🛍️ Retail & E-commerce](#-零售--电商) | 10+ | [docs/retail.md](docs/retail.md) | Demand, customer, supply chain |
+| 12 | [📄 OCR & Document](#-ocr--文档理解) | 12+ | [docs/ocr.md](docs/ocr.md) | Scene text, receipt, table, handwriting |
+| 13 | [🌍 Remote Sensing](#-遥感--地理空间) | 10+ | [docs/remote-sensing.md](docs/remote-sensing.md) | Satellite, land use, disaster |
+| 14 | [⚡ Energy & Smart City](#-能源--智慧城市) | 10+ | [docs/energy.md](docs/energy.md) | Predictive maintenance, grid, IoT |
+| 15 | [📊 Classic ML](#-经典-ml-基准) | 12+ | [docs/classic-ml.md](docs/classic-ml.md) | Benchmarking, learning, prototyping |
 
 ---
 
 ## 👁️ 计算机视觉
 
-> 📄 **完整指南** → [docs/cv.md](docs/cv.md)
+> 📄 Full guide → [docs/cv.md](docs/cv.md)
 
-### 🔥 TOP 5 高商业价值数据集
-
-| 数据集 | 规模 | 商业价值 | 许可证 | 核心场景 |
-|--------|------|---------|--------|---------|
-| **MS COCO** | 33万图/80类/150万标注 | ⭐⭐⭐⭐⭐ | CC BY 4.0 | 通用检测/分割，工业基础 |
-| **Open Images v7** | 900万图/600+类 | ⭐⭐⭐⭐⭐ | CC BY 4.0 | 大规模长尾类别识别 |
-| **ImageNet** | 1400万图/2万+类 | ⭐⭐⭐⭐⭐ | 研究用途 | 预训练骨干网络 |
-| **VGGFace2** | 330万图/9131人 | ⭐⭐⭐⭐ | 研究用途 | 人脸识别/验证 |
-| **CelebA** | 20万+图/40属性 | ⭐⭐⭐⭐ | 非商用 | 人脸属性/生成/编辑 |
+| Dataset | Scale | License | Use Case |
+|---------|-------|---------|----------|
+| **MS COCO** | 330K images / 80 classes / 1.5M annotations | CC BY 4.0 | Detection, segmentation, keypoints |
+| **Open Images v7** | 9M images / 600+ classes | CC BY 4.0 | Large-scale detection |
+| **ImageNet** | 14M images / 20K+ classes | Research | Backbone pre-training |
+| **VGGFace2** | 3.3M images / 9K identities | CC BY-SA | Face recognition |
+| **Kinetics-700** | 650K+ videos / 700 classes | Research | Action recognition |
 
 ---
 
 ## 🚗 自动驾驶 & 3D
 
-> 📄 **完整指南** → [docs/autonomous-driving.md](docs/autonomous-driving.md)
+> 📄 Full guide → [docs/autonomous-driving.md](docs/autonomous-driving.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 传感器 | 商业价值 | 核心场景 |
-|--------|--------|---------|---------|
-| **Waymo Open** | LiDAR+Camera | ⭐⭐⭐⭐⭐ | 自动驾驶全栈感知 |
-| **nuScenes** | LiDAR+Radar+Camera | ⭐⭐⭐⭐⭐ | 多模态融合感知 |
-| **KITTI** | LiDAR+Camera | ⭐⭐⭐⭐ | 3D检测经典基准 |
-| **BDD100K** | Camera | ⭐⭐⭐⭐ | 视觉驾驶/ADAS |
-| **ScanNet** | RGB-D | ⭐⭐⭐⭐ | 室内3D场景理解 |
+| Dataset | Sensors | Scale | Use Case |
+|---------|---------|-------|----------|
+| **Waymo Open** | LiDAR + Camera | 1150 scenes / 12M 3D labels | Full-stack perception |
+| **nuScenes** | LiDAR + Radar + Camera | 1000 scenes / 1.4M 3D boxes | Multi-modal fusion |
+| **KITTI** | LiDAR + Stereo | 15K frames | 3D detection benchmark |
+| **BDD100K** | Camera | 100K videos | Visual driving / ADAS |
+| **ScanNet** | RGB-D | 1513 indoor scans | Indoor 3D understanding |
 
 ---
 
 ## 🤖 机器人 & 强化学习
 
-> 📄 **完整指南** → [docs/robotics.md](docs/robotics.md)
+> 📄 Full guide → [docs/robotics.md](docs/robotics.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **NVIDIA Physical AI** | 15TB/32万+轨迹 | ⭐⭐⭐⭐⭐ | 通用机器人/AV安全 |
-| **Open X-Embodiment** | 多机构联合 | ⭐⭐⭐⭐⭐ | 通用机器人策略 |
-| **DROID** | 7.6万+轨迹/22种机器人 | ⭐⭐⭐⭐ | 多机器人泛化 |
-| **BridgeData V2** | 6万+episodes | ⭐⭐⭐⭐ | 桌面操作 |
-| **D4RL** | 多环境 | ⭐⭐⭐ | 离线RL基准 |
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **NVIDIA Physical AI** | 15TB / 320K+ trajectories | Unified robotics + AV |
+| **Open X-Embodiment** | Multi-institution | Generalist robot policy |
+| **DROID** | 76K+ trajectories / 22 robots | Cross-robot generalization |
+| **BridgeData V2** | 60K+ episodes | Tabletop manipulation |
+| **D4RL** | Multiple environments | Offline RL benchmark |
 
 ---
 
 ## 🏭 工业检测 & 制造
 
-> 📄 **完整指南** → [docs/industrial.md](docs/industrial.md)
+> 📄 Full guide → [docs/industrial.md](docs/industrial.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **MVTec AD** | 5000+图/15类 | ⭐⭐⭐⭐⭐ | 工业异常检测金标准 |
-| **VisA** | 10000+图/12类 | ⭐⭐⭐⭐⭐ | 电子元件复杂缺陷 |
-| **Kaputt (Amazon)** | 23.8万图 | ⭐⭐⭐⭐⭐ | 零售物流损伤检测 |
-| **MSDD** | 13.8万图 | ⭐⭐⭐⭐ | 金属表面缺陷 |
-| **Wafer Map** | 3.8万图 | ⭐⭐⭐⭐ | 半导体良率 |
+| Dataset | Scale | License | Use Case |
+|---------|-------|---------|----------|
+| **MVTec AD** | 5K+ images / 15 classes | CC BY-NC-SA | Anomaly detection gold standard |
+| **VisA** | 10K+ images / 12 classes | CC BY 4.0 | Complex electronic defects |
+| **Kaputt (Amazon)** | 238K images | Apache 2.0 | Product damage detection |
+| **MSDD** | 138K images | Research | Metal surface defects |
+| **Wafer Map** | 38K images | Research | Semiconductor yield |
 
 ---
 
 ## 🏥 医疗健康 & 生物信息
 
-> 📄 **完整指南** → [docs/medical.md](docs/medical.md)
+> 📄 Full guide → [docs/medical.md](docs/medical.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **MIMIC-IV** | 百万级ICU记录 | ⭐⭐⭐⭐⭐ | 临床预测/药物研发 |
-| **NIH Chest X-ray** | 11万+图 | ⭐⭐⭐⭐⭐ | 胸部疾病AI筛查 |
-| **CheXpert** | 22万+图 | ⭐⭐⭐⭐⭐ | 放射学AI |
-| **TCIA** | 多癌症类型 | ⭐⭐⭐⭐ | 肿瘤影像分析 |
-| **gnomAD** | 全基因组 | ⭐⭐⭐⭐ | 基因变异解读 |
+| Dataset | Scale | Modality | Use Case |
+|---------|-------|----------|----------|
+| **MIMIC-IV** | 400K+ ICU admissions | EHR | Clinical prediction |
+| **NIH Chest X-ray** | 110K+ images | X-ray | Thoracic disease detection |
+| **CheXpert** | 220K+ images | Chest X-ray | Radiology AI |
+| **TCIA** | Multi-cancer | CT/MRI/PET | Tumor imaging |
+| **gnomAD** | 760K+ exomes | Genomics | Variant interpretation |
 
 ---
 
 ## 💰 金融 & 风控
 
-> 📄 **完整指南** → [docs/finance.md](docs/finance.md)
+> 📄 Full guide → [docs/finance.md](docs/finance.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **Credit Card Fraud** | 28万+交易 | ⭐⭐⭐⭐⭐ | 反欺诈系统 |
-| **IEEE-CIS Fraud** | 59万+交易 | ⭐⭐⭐⭐⭐ | 在线支付欺诈 |
-| **Lending Club** | 数百万笔贷款 | ⭐⭐⭐⭐ | 信用评估 |
-| **Yahoo Finance** | 全球股票 | ⭐⭐⭐⭐ | 量化策略 |
-| **SEC EDGAR** | 上市公司文件 | ⭐⭐⭐⭐ | 财务分析/合规 |
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **Credit Card Fraud** | 285K transactions | Fraud detection |
+| **IEEE-CIS Fraud** | 590K+ transactions | Online payment fraud |
+| **Lending Club** | Millions of loans | Credit scoring |
+| **Elliptic Bitcoin** | 200K+ transactions (graph) | AML / illicit detection |
+| **SEC EDGAR** | All US public filings | Financial analysis |
 
 ---
 
 ## 🔊 语音 & 音频
 
-> 📄 **完整指南** → [docs/speech-audio.md](docs/speech-audio.md)
+> 📄 Full guide → [docs/speech-audio.md](docs/speech-audio.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **Common Voice** | 2万+h/100+语言 | ⭐⭐⭐⭐⭐ | 多语言语音助手 |
-| **LibriSpeech** | 1000h 英语 | ⭐⭐⭐⭐⭐ | ASR 行业基准 |
-| **AudioSet** | 200万+/632类 | ⭐⭐⭐⭐⭐ | 音频事件检测 |
-| **VoxCeleb** | 数千说话人 | ⭐⭐⭐⭐ | 声纹识别 |
-| **People's Speech** | 3万+h | ⭐⭐⭐⭐ | 大规模ASR训练 |
+| Dataset | Scale | License | Use Case |
+|---------|-------|---------|----------|
+| **Common Voice** | 20K+ hours / 100+ languages | CC0 | Multilingual ASR |
+| **LibriSpeech** | 1000h English | CC BY 4.0 | ASR benchmark |
+| **AudioSet** | 2M+ clips / 632 classes | CC BY 4.0 | Audio event detection |
+| **VoxCeleb** | 7K+ speakers | Research | Speaker verification |
+| **People's Speech** | 30K+ hours | CC BY-SA | Large-scale ASR |
 
 ---
 
 ## 📝 NLP 任务
 
-> 📄 **完整指南** → [docs/nlp.md](docs/nlp.md)
+> 📄 Full guide → [docs/nlp.md](docs/nlp.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **IMDb Reviews** | 5万条 | ⭐⭐⭐⭐ | 情感分析基准 |
-| **Amazon Reviews** | 千万级 | ⭐⭐⭐⭐⭐ | 产品舆情/推荐 |
-| **AG News** | 10万+ | ⭐⭐⭐⭐ | 新闻自动分类 |
-| **Sentiment140** | 160万推文 | ⭐⭐⭐⭐ | 社交媒体监控 |
-| **SQuAD 2.0** | 15万+问答 | ⭐⭐⭐⭐ | 智能问答系统 |
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **Amazon Reviews** | 230M+ reviews | Sentiment / recommendation |
+| **IMDb Reviews** | 50K reviews | Sentiment benchmark |
+| **AG News** | 120K articles | Text classification |
+| **SQuAD 2.0** | 150K+ QA pairs | Reading comprehension |
+| **CoNLL-2003** | Standard NER | Named entity recognition |
 
 ---
 
 ## 🛒 推荐系统 & 图网络
 
-> 📄 **完整指南** → [docs/recommendation.md](docs/recommendation.md)
+> 📄 Full guide → [docs/recommendation.md](docs/recommendation.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 规模 | 商业价值 | 核心场景 |
-|--------|------|---------|---------|
-| **MovieLens 25M** | 2500万评分 | ⭐⭐⭐⭐⭐ | 推荐系统研发 |
-| **Amazon Product Data** | 亿级交互 | ⭐⭐⭐⭐⭐ | 电商推荐 |
-| **Yelp Open Dataset** | 百万级评论 | ⭐⭐⭐⭐ | POI/本地服务推荐 |
-| **MIND (Microsoft)** | 百万级新闻交互 | ⭐⭐⭐⭐ | 新闻/内容推荐 |
-| **OGB** | 多种图基准 | ⭐⭐⭐⭐ | 图神经网络 |
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **MovieLens 25M** | 25M ratings | Collaborative filtering |
+| **Amazon Product Data** | 230M+ interactions | E-commerce recommendation |
+| **Yelp Open Dataset** | 6.9M reviews | POI / local recommendation |
+| **OGB** | Multiple graph benchmarks | Graph neural networks |
+| **SNAP** | Large-scale networks | Social / citation graphs |
 
 ---
 
 ## ⏱️ 时间序列 & 异常检测
 
-> 📄 **完整指南** → [docs/timeseries.md](docs/timeseries.md)
+> 📄 Full guide → [docs/timeseries.md](docs/timeseries.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 商业价值 | 核心场景 |
-|--------|---------|---------|
-| **Monash TS Repository** | ⭐⭐⭐⭐⭐ | 多领域时序预测标准 |
-| **NAB (Numenta)** | ⭐⭐⭐⭐⭐ | 实时流异常检测 |
-| **NASA SMAP & MSL** | ⭐⭐⭐⭐ | 设备故障预警 |
-| **SWaT** | ⭐⭐⭐⭐ | 工控安全 |
-| **NYC Taxi** | ⭐⭐⭐⭐ | 需求预测/调度 |
+| Dataset | Use Case |
+|---------|----------|
+| **Monash TS Repository** | Multi-domain forecasting benchmark |
+| **NAB (Numenta)** | Real-time anomaly detection |
+| **NASA SMAP & MSL** | Equipment fault prediction |
+| **SWaT** | Industrial control security |
+| **M5 Forecasting** | Hierarchical retail forecasting |
 
 ---
 
 ## 🛍️ 零售 & 电商
 
-> 📄 **完整指南** → [docs/retail.md](docs/retail.md)
+> 📄 Full guide → [docs/retail.md](docs/retail.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 商业价值 | 核心场景 |
-|--------|---------|---------|
-| **Instacart Market Basket** | ⭐⭐⭐⭐⭐ | 购物篮分析/推荐 |
-| **UCI Online Retail** | ⭐⭐⭐⭐ | RFM/客户分群 |
-| **Walmart Sales Forecasting** | ⭐⭐⭐⭐⭐ | 零售需求预测 |
-| **Olist Brazilian E-Commerce** | ⭐⭐⭐⭐ | 全链路电商分析 |
-| **M5 Forecasting** | ⭐⭐⭐⭐⭐ | 层级时序预测 |
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **Instacart Market Basket** | 3M orders / 200K users | Basket analysis |
+| **M5 Forecasting (Walmart)** | 42K SKUs / 1941 days | Demand forecasting |
+| **H&M Recommendations** | 31M+ transactions | Fashion recommendation |
+| **Olist Brazilian E-Commerce** | 100K orders | End-to-end e-commerce |
+| **UCI Online Retail** | 1M+ transactions | Customer segmentation |
 
 ---
 
 ## 📄 OCR & 文档理解
 
-> 📄 **完整指南** → [docs/ocr.md](docs/ocr.md)
+> 📄 Full guide → [docs/ocr.md](docs/ocr.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 商业价值 | 核心场景 |
-|--------|---------|---------|
-| **CORD (Receipt)** | ⭐⭐⭐⭐⭐ | 票据/发票识别 |
-| **IAM Handwriting** | ⭐⭐⭐⭐ | 手写体识别 |
-| **MIST (场景文字)** | ⭐⭐⭐⭐ | 多语言户外文字 |
-| **Total-Text** | ⭐⭐⭐⭐ | 弯曲文字检测 |
-| **NVIDIA OCR Data** | ⭐⭐⭐⭐⭐ | 通用文档OCR |
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **CORD** | 11K+ receipts | Receipt / invoice parsing |
+| **PubTables-1M** | 1M tables | Table detection & structure |
+| **DocVQA** | 12K images / 50K+ QA | Document question answering |
+| **PubLayNet** | 360K+ images | Document layout analysis |
+| **IAM Handwriting** | Standard | Handwriting recognition |
 
 ---
 
 ## 🌍 遥感 & 地理空间
 
-> 📄 **完整指南** → [docs/remote-sensing.md](docs/remote-sensing.md)
+> 📄 Full guide → [docs/remote-sensing.md](docs/remote-sensing.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 商业价值 | 核心场景 |
-|--------|---------|---------|
-| **Sentinel-2** | ⭐⭐⭐⭐⭐ | 农业/城市/环境监测 |
-| **SpaceNet** | ⭐⭐⭐⭐⭐ | 建筑/道路提取 |
-| **BigEarthNet** | ⭐⭐⭐⭐ | 土地利用分类 |
-| **Landsat** | ⭐⭐⭐⭐ | 长时间序列变化检测 |
-| **xView** | ⭐⭐⭐⭐ | 高分辨率目标检测 |
+| Dataset | Resolution | Use Case |
+|---------|-----------|----------|
+| **Sentinel-2** | 10m multispectral | Agriculture / urban / environment |
+| **SpaceNet** | High-res / 7 challenges | Building / road extraction |
+| **BigEarthNet** | 590K Sentinel-2 patches | Land use classification |
+| **xView** | 1M+ objects / 60 classes | Overhead object detection |
+| **xBD** | Pre/post disaster | Damage assessment |
 
 ---
 
 ## ⚡ 能源 & 智慧城市
 
-> 📄 **完整指南** → [docs/energy.md](docs/energy.md)
+> 📄 Full guide → [docs/energy.md](docs/energy.md)
 
-### 🔥 TOP 5
-
-| 数据集 | 商业价值 | 核心场景 |
-|--------|---------|---------|
-| **NASA Turbofan (C-MAPSS)** | ⭐⭐⭐⭐⭐ | 预测性维护/RUL |
-| **UCI Smart Meter** | ⭐⭐⭐⭐ | 用电负荷预测 |
-| **Grid Stability** | ⭐⭐⭐⭐ | 电网故障检测 |
-| **ASHRAE Energy** | ⭐⭐⭐⭐ | 建筑能耗优化 |
-| **Backblaze Hard Drive** | ⭐⭐⭐⭐⭐ | 硬盘故障预测 |
+| Dataset | Use Case |
+|---------|----------|
+| **NASA C-MAPSS** | Remaining useful life prediction |
+| **Backblaze Hard Drive** | Disk failure prediction (real production) |
+| **ASHRAE Energy** | Building energy optimization |
+| **UCI Smart Meter** | Load forecasting |
+| **NYC Open Data** | Urban analytics |
 
 ---
 
 ## 📊 经典 ML 基准
 
-> 📄 **完整指南** → [docs/classic-ml.md](docs/classic-ml.md)
+> 📄 Full guide → [docs/classic-ml.md](docs/classic-ml.md)
 
-| 数据集 | 任务 | 商业价值 | 来源 |
-|--------|------|---------|------|
-| **Titanic** | 二分类 | ⭐⭐ | Kaggle |
-| **House Prices** | 回归 | ⭐⭐⭐ | Kaggle |
-| **Credit Card Fraud** | 异常检测 | ⭐⭐⭐⭐⭐ | Kaggle |
-| **Adult Income** | 二分类 | ⭐⭐⭐ | UCI |
-| **Wine Quality** | 分类/回归 | ⭐⭐ | UCI |
-
----
-
-## 🔧 工具推荐
-
-| 工具 | 用途 | 安装 |
-|------|------|------|
-| `datasets` (HF) | 一行加载数据集 | `pip install datasets` |
-| `kaggle` CLI | Kaggle 数据下载 | `pip install kaggle` |
-| Roboflow | CV 数据集格式转换 | [roboflow.com](https://roboflow.com) |
-| DVC | 数据版本管理 | `pip install dvc` |
-| Label Studio | 数据标注 | `pip install label-studio` |
+| Dataset | Task | Source |
+|---------|------|--------|
+| **Titanic** | Binary classification | Kaggle |
+| **House Prices** | Regression | Kaggle |
+| **Credit Card Fraud** | Anomaly detection | Kaggle |
+| **Adult Income** | Binary classification | UCI |
+| **Wine Quality** | Classification / regression | UCI |
 
 ---
 
-## 📜 许可证说明
+## 🔧 Tools
 
-> ⚠️ **重要**：使用任何数据集前，请务必确认其许可证是否允许你的用途（学术/商用）。
+| Tool | Purpose | Install |
+|------|---------|---------|
+| `datasets` (HF) | Load any HF dataset in one line | `pip install datasets` |
+| `kaggle` CLI | Download Kaggle datasets | `pip install kaggle` |
+| Roboflow | CV dataset format conversion | [roboflow.com](https://roboflow.com) |
+| DVC | Data version control | `pip install dvc` |
+| Label Studio | Data annotation | `pip install label-studio` |
 
-| 许可证 | 商用 | 常见数据集 |
-|--------|------|-----------|
+---
+
+## 📜 License Guide
+
+| License | Commercial Use | Common Datasets |
+|---------|---------------|-----------------|
 | CC BY 4.0 | ✅ | COCO, Open Images |
-| CC BY-NC | ❌ | CelebA, 部分学术数据集 |
-| Apache 2.0 | ✅ | 部分 HF 数据集 |
-| 自定义研究协议 | ❌ | ImageNet, Cityscapes, MIMIC |
-| 公共领域 | ✅ | LibriSpeech, Landsat |
+| CC BY-NC | ❌ | CelebA, some academic |
+| Apache 2.0 | ✅ | Some HF datasets |
+| Custom Research | ❌ | ImageNet, Cityscapes, MIMIC |
+| Public Domain | ✅ | LibriSpeech, Landsat |
 
 ---
 
-## 🤝 贡献
+## 🤝 Contributing
 
-欢迎提交 PR 补充数据集！请按照以下格式：
+PRs welcome! Please follow this format:
 
 ```markdown
-| **数据集名** | 规模描述 | ⭐⭐⭐⭐ | 许可证 | 核心场景 |
+| **Dataset Name** | Scale | License | Use Case |
 ```
 
 ## 📄 License
 
-本仓库文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。
+This repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
 <p align="center">
-  <sub>⭐ 觉得有用？给个 Star 支持一下！</sub>
+  <sub>⭐ Found it useful? Give it a Star!</sub>
 </p>

@@ -1,46 +1,49 @@
-# 📊 经典 ML 基准数据集深度指南
+# 📊 Classic ML Benchmark Datasets
 
-> 入门学习、教学培训、算法验证的基石
-
----
-
-## 📋 分类
-
-| 数据集 | 规模 | 任务 | 商业价值 | 来源 |
-|--------|------|------|---------|------|
-| **Titanic** | 891条/12特征 | 二分类 | ⭐⭐ | [Kaggle](https://www.kaggle.com/c/titanic) |
-| **Adult Income** | 4.9万条/14特征 | 二分类 | ⭐⭐⭐ | [UCI](https://archive.ics.uci.edu/ml/datasets/adult) |
-| **Breast Cancer Wisconsin** | 569条/30特征 | 二分类 | ⭐⭐⭐ | [UCI](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) |
-| **Heart Disease** | 303条/13特征 | 二分类 | ⭐⭐⭐ | [UCI](https://archive.ics.uci.edu/ml/datasets/heart+disease) |
-| **Bank Marketing** | 4.5万条/17特征 | 二分类 | ⭐⭐⭐⭐ | [UCI](https://archive.ics.uci.edu/ml/datasets/bank+marketing) |
-| **Iris** | 150条/4特征 | 多分类 | ⭐ | [UCI](https://archive.ics.uci.edu/ml/datasets/iris) |
-| **Wine Quality** | 6497条/12特征 | 分类/回归 | ⭐⭐ | [UCI](https://archive.ics.uci.edu/ml/datasets/wine+quality) |
+> Foundational datasets for learning, teaching, and algorithm validation
 
 ---
 
-## 📈 回归
+## 📋 Classification
 
-| 数据集 | 规模 | 商业价值 | 来源 |
-|--------|------|---------|------|
-| **House Prices** | 1460条/79特征 | ⭐⭐⭐ | [Kaggle](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) |
-| **Boston Housing** | 506条/13特征 | ⭐⭐ | sklearn (已弃用但经典) |
-| **California Housing** | 2万条 | ⭐⭐⭐ | sklearn |
-| **Ames Housing** | 2930条/80特征 | ⭐⭐⭐ | Kaggle |
-
----
-
-## ⚠️ 异常检测 & 不平衡
-
-| 数据集 | 规模 | 商业价值 | 场景 |
-|--------|------|---------|------|
-| **Credit Card Fraud** | 28.5万条 | ⭐⭐⭐⭐⭐ | 金融反欺诈 |
-| **KDD Cup 1999** | 500万条 | ⭐⭐⭐ | 网络入侵检测 |
-
-### 💼 使用建议
-- **教学/培训**：Iris → Titanic → House Prices → Credit Card Fraud 渐进
-- **算法验证**：用经典数据集验证新算法的有效性
-- **面试准备**：Adult Income + Bank Marketing 是常见面试题数据集
+| Dataset | Scale | Task | Source |
+|---------|-------|------|--------|
+| **Titanic** | 891 records / 12 features | Binary classification | [Kaggle](https://www.kaggle.com/c/titanic) |
+| **Adult Income** | 49K records / 14 features | Binary classification | [UCI](https://archive.ics.uci.edu/ml/datasets/adult) |
+| **Breast Cancer Wisconsin** | 569 records / 30 features | Binary classification | [UCI](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) |
+| **Heart Disease** | 303 records / 13 features | Binary classification | [UCI](https://archive.ics.uci.edu/ml/datasets/heart+disease) |
+| **Bank Marketing** | 45K records / 17 features | Binary classification | [UCI](https://archive.ics.uci.edu/ml/datasets/bank+marketing) |
+| **Iris** | 150 records / 4 features | Multi-class classification | [UCI](https://archive.ics.uci.edu/ml/datasets/iris) |
+| **Wine Quality** | 6497 records / 12 features | Classification / regression | [UCI](https://archive.ics.uci.edu/ml/datasets/wine+quality) |
 
 ---
 
-[← 返回主页](../README.md)
+## 📈 Regression
+
+| Dataset | Scale | Source |
+|---------|-------|--------|
+| **House Prices** | 1460 records / 79 features | [Kaggle](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) |
+| **Boston Housing** | 506 records / 13 features | sklearn (deprecated but classic) |
+| **California Housing** | 20K records | sklearn |
+| **Ames Housing** | 2930 records / 80 features | Kaggle |
+
+---
+
+## ⚠️ Anomaly Detection & Imbalanced
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **Credit Card Fraud** | 285K records | Financial fraud detection |
+| **KDD Cup 1999** | 5M records | Network intrusion detection |
+
+---
+
+### 📚 Learning Path
+
+```
+Iris → Titanic → House Prices → Credit Card Fraud → Kaggle Competitions
+```
+
+---
+
+[← Back to Home](../README.md)

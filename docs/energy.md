@@ -1,46 +1,40 @@
-# ⚡ 能源 & 智慧城市数据集深度指南
+# ⚡ Energy & Smart City Datasets
 
 ---
 
-## 🔧 预测性维护
+## 🔧 Predictive Maintenance
 
-| 数据集 | 规模 | 商业价值 | 许可证 | 场景 |
-|--------|------|---------|--------|------|
-| **NASA C-MAPSS** | 4子集/涡扇发动机 | ⭐⭐⭐⭐⭐ | 公开 ✅ | 剩余寿命(RUL)预测 |
-| **Backblaze Hard Drive** | 25万+/日/季度更新 | ⭐⭐⭐⭐⭐ | CC BY 4.0 ✅ | 硬盘故障预测(真实数据) |
-| **FEMTO Bearing** | 振动+温度 | ⭐⭐⭐⭐ | 公开 | 轴承退化实验 |
-| **Azure Predictive Maintenance** | 模拟数据 | ⭐⭐⭐ | MIT ✅ | 通用设备维护 |
-| **AI4I Predictive Maintenance** | 1万条/5种故障 | ⭐⭐⭐⭐ | CC BY 4.0 ✅ | UCI工业维护 |
-
----
-
-## ⚡ 能源 & 电力
-
-| 数据集 | 规模 | 商业价值 | 场景 |
-|--------|------|---------|------|
-| **ASHRAE Energy Prediction** | 2380栋建筑/3年 | ⭐⭐⭐⭐⭐ | 建筑能耗优化 |
-| **UCI Smart Meter** | 高分辨率负荷 | ⭐⭐⭐⭐ | 用电负荷预测 |
-| **Grid Stability (UCI)** | 6万条/模拟 | ⭐⭐⭐⭐ | 电网稳定性 |
-| **PECAN Street** | 1000+家庭/秒级 | ⭐⭐⭐⭐⭐ | 家庭用电/光伏 |
-| **Wind Turbine SCADA** | 多数据集 | ⭐⭐⭐⭐ | 风电功率预测 |
+| Dataset | Scale | License | Use Case |
+|---------|-------|---------|----------|
+| **NASA C-MAPSS** | 4 subsets / turbofan engine | Public | Remaining useful life (RUL) prediction |
+| **Backblaze Hard Drive** | 250K+ drives / daily / quarterly updated | CC BY 4.0 | Disk failure prediction (real production) |
+| **FEMTO Bearing** | Vibration + temperature | Public | Bearing degradation experiment |
+| **Azure Predictive Maintenance** | Simulated | MIT | General equipment maintenance |
+| **AI4I Predictive Maintenance** | 10K records / 5 failure modes | CC BY 4.0 | UCI industrial maintenance |
 
 ---
 
-## 🏙️ 智慧城市 & IoT
+## ⚡ Energy & Power
 
-| 数据集 | 商业价值 | 场景 |
-|--------|---------|------|
-| **NYC Open Data** | ⭐⭐⭐⭐ | 城市运营(311投诉/交通/犯罪) |
-| **Chicago Crime** | ⭐⭐⭐⭐ | 犯罪预测/警力调度 |
-| **Air Quality (UCI/EPA)** | ⭐⭐⭐⭐ | 空气质量预测 |
-| **Citibike Trip Data** | ⭐⭐⭐⭐ | 共享出行调度 |
-
-### 💼 商业落地建议
-- **工业维护SaaS**：C-MAPSS + Backblaze → 预测性维护产品
-- **建筑节能**：ASHRAE → 暖通空调智能控制(碳中和)
-- **电力交易**：Smart Meter → 负荷预测/需求响应
-- **数据中心运维**：Backblaze → 存储设备更换策略
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **ASHRAE Energy Prediction** | 2380 buildings / 3 years | Building energy optimization |
+| **UCI Smart Meter** | High-resolution load data | Load forecasting |
+| **Grid Stability (UCI)** | 60K records / simulated | Grid stability detection |
+| **PECAN Street** | 1000+ homes / second-level | Home energy / solar |
+| **Wind Turbine SCADA** | Multiple datasets | Wind power prediction |
 
 ---
 
-[← 返回主页](../README.md)
+## 🏙️ Smart City & IoT
+
+| Dataset | Use Case |
+|---------|----------|
+| **NYC Open Data** | Urban operations (311 / traffic / crime) |
+| **Chicago Crime** | Crime prediction / police allocation |
+| **Air Quality (UCI/EPA)** | Air quality forecasting |
+| **Citibike Trip Data** | Bike-sharing dispatch optimization |
+
+---
+
+[← Back to Home](../README.md)

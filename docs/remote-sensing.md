@@ -1,53 +1,47 @@
-# 🌍 遥感 & 地理空间数据集深度指南
+# 🌍 Remote Sensing & Geospatial Datasets
 
 ---
 
-## 🛰️ 卫星影像
+## 🛰️ Satellite Imagery
 
-| 数据集 | 分辨率 | 商业价值 | 许可证 | 下载 |
-|--------|--------|---------|--------|------|
-| **Sentinel-2 (ESA)** | 10m/多光谱 | ⭐⭐⭐⭐⭐ | 公开免费 ✅ | [Copernicus](https://scihub.copernicus.eu/) |
-| **Landsat (NASA/USGS)** | 30m/40年+历史 | ⭐⭐⭐⭐ | 公开免费 ✅ | [USGS EarthExplorer](https://earthexplorer.usgs.gov/) |
-| **NAIP (美国)** | 1m | ⭐⭐⭐⭐ | 公开 ✅ | AWS Open Data |
-
----
-
-## 🏘️ 建筑 & 道路提取
-
-| 数据集 | 规模 | 商业价值 | 场景 |
-|--------|------|---------|------|
-| **SpaceNet** | 7轮挑战/多城市 | ⭐⭐⭐⭐⭐ | 建筑/道路/洪水 |
-| **xView** | 100万+目标/60类 | ⭐⭐⭐⭐ | 高分辨率目标检测 |
-| **DeepGlobe** | 3类任务 | ⭐⭐⭐⭐ | 道路/建筑/土地利用 |
-| **Inria Aerial** | 810km²/5城市 | ⭐⭐⭐⭐ | 建筑物分割 |
+| Dataset | Resolution | License | Download |
+|---------|-----------|---------|----------|
+| **Sentinel-2 (ESA)** | 10m / multispectral | Public | [Copernicus](https://scihub.copernicus.eu/) |
+| **Landsat (NASA/USGS)** | 30m / 40+ years history | Public | [USGS EarthExplorer](https://earthexplorer.usgs.gov/) |
+| **NAIP (US)** | 1m | Public | AWS Open Data |
 
 ---
 
-## 🌾 土地利用 & 农业
+## 🏘️ Building & Road Extraction
 
-| 数据集 | 规模 | 商业价值 | 场景 |
-|--------|------|---------|------|
-| **BigEarthNet** | 59万图/43类 | ⭐⭐⭐⭐ | 土地利用分类 |
-| **EuroSAT** | 2.7万图/10类 | ⭐⭐⭐ | 遥感分类入门 |
-| **CropHarvest** | 全球/9万+点 | ⭐⭐⭐⭐⭐ | 作物产量预测 |
-| **So2Sat LCZ42** | 40万图/17类 | ⭐⭐⭐⭐ | 城市气候带 |
-
----
-
-## 🌊 灾害 & 变化检测
-
-| 数据集 | 商业价值 | 场景 |
-|--------|---------|------|
-| **xBD** | ⭐⭐⭐⭐⭐ | 灾害损失评估(建筑损伤分级) |
-| **LEVIR-CD** | ⭐⭐⭐⭐ | 建筑变化检测(城市扩张) |
-| **Functional Map of World (fMoW)** | ⭐⭐⭐⭐ | 多时相功能分类 |
-
-### 💼 商业落地建议
-- **保险理赔**：xBD → 灾后卫星影像自动损失评估
-- **城市规划**：SpaceNet + LEVIR-CD → 建筑/道路变化监测
-- **精准农业**：CropHarvest + Sentinel-2 → 产量预测/灌溉优化
-- **碳汇监测**：BigEarthNet → 森林/植被覆盖变化
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **SpaceNet** | 7 challenges / multi-city | Building / road / flood mapping |
+| **xView** | 1M+ objects / 60 classes | High-res overhead object detection |
+| **DeepGlobe** | 3 task types | Road / building / land use |
+| **Inria Aerial** | 810km² / 5 cities | Building segmentation |
 
 ---
 
-[← 返回主页](../README.md)
+## 🌾 Land Use & Agriculture
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **BigEarthNet** | 590K patches / 43 classes | Land use classification |
+| **EuroSAT** | 27K images / 10 classes | Remote sensing classification intro |
+| **CropHarvest** | Global / 90K+ points | Crop yield prediction |
+| **So2Sat LCZ42** | 400K images / 17 classes | Urban climate zones |
+
+---
+
+## 🌊 Disaster & Change Detection
+
+| Dataset | Use Case |
+|---------|----------|
+| **xBD** | Disaster damage assessment (building damage grading) |
+| **LEVIR-CD** | Building change detection (urban expansion) |
+| **Functional Map of World (fMoW)** | Multi-temporal functional classification |
+
+---
+
+[← Back to Home](../README.md)

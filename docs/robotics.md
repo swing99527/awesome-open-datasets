@@ -1,34 +1,29 @@
-# 🤖 机器人 & 强化学习数据集深度指南
+# 🤖 Robotics & Reinforcement Learning Datasets
 
 ---
 
-## 🦾 机器人操作
+## 🦾 Robot Manipulation
 
-| 数据集 | 规模 | 商业价值 | 许可证 | 说明 |
-|--------|------|---------|--------|------|
-| **NVIDIA Physical AI** | 15TB/32万+轨迹 | ⭐⭐⭐⭐⭐ | Apache 2.0 ✅ | 2025发布，含OpenUSD资产，统一机器人+AV |
-| **Open X-Embodiment (RT-X)** | 22种机器人/百万级 | ⭐⭐⭐⭐⭐ | 混合 | 多机构联合，通用策略预训练标准 |
-| **DROID** | 7.6万+轨迹/22种机器人 | ⭐⭐⭐⭐ | MIT ✅ | 多机器人泛化操作 |
-| **BridgeData V2** | 6万+episodes | ⭐⭐⭐⭐ | MIT ✅ | WidowX日常桌面操作 |
-| **RoboNet** | 1500万帧/多机器人 | ⭐⭐⭐ | MIT ✅ | 视频预测/模型学习 |
-| **RH20T** | 11万+轨迹/147任务 | ⭐⭐⭐⭐ | CC BY 4.0 ✅ | 清华/北大多模态操作 |
-
----
-
-## 🎮 强化学习基准
-
-| 数据集/环境 | 商业价值 | 说明 |
-|-------------|---------|------|
-| **D4RL** | ⭐⭐⭐ | 离线RL标准(MuJoCo/Maze/Kitchen) |
-| **Minari** | ⭐⭐⭐ | Farama基金会RL数据标准 |
-| **RLBench** | ⭐⭐⭐⭐ | 100+任务机械臂仿真基准 |
-| **IKEA Assembly** | ⭐⭐⭐ | 家具组装操作 |
-
-### 💼 商业落地建议
-- **仓储物流**：RT-X + DROID → 分拣/码垛机器人
-- **制造装配**：RLBench → 精密装配仿真到实物迁移
-- **服务机器人**：BridgeData → 家庭/餐饮服务操作
+| Dataset | Scale | License | Description |
+|---------|-------|---------|-------------|
+| **NVIDIA Physical AI** | 15TB / 320K+ trajectories | Apache 2.0 | Unified robotics + AV, with OpenUSD assets |
+| **Open X-Embodiment (RT-X)** | 22 robot types / multi-institution | Mixed | Standard for generalist robot policy pre-training |
+| **DROID** | 76K+ trajectories / 22 robots | MIT | Cross-robot generalization |
+| **BridgeData V2** | 60K+ episodes | MIT | WidowX tabletop manipulation |
+| **RoboNet** | 15M frames / multi-robot | MIT | Video prediction / model learning |
+| **RH20T** | 110K+ trajectories / 147 tasks | CC BY 4.0 | Multi-modal manipulation (Tsinghua/PKU) |
 
 ---
 
-[← 返回主页](../README.md)
+## 🎮 RL Benchmarks
+
+| Dataset / Environment | Description |
+|-----------------------|-------------|
+| **D4RL** | Offline RL standard (MuJoCo / Maze / Kitchen) |
+| **Minari** | Farama Foundation RL data standard |
+| **RLBench** | 100+ task robot arm simulation benchmark |
+| **IKEA Assembly** | Furniture assembly manipulation |
+
+---
+
+[← Back to Home](../README.md)

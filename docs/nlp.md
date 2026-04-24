@@ -1,60 +1,54 @@
-# 📝 NLP 任务数据集深度指南
+# 📝 NLP Task Datasets
 
-> 不含LLM训练，专注于传统NLP任务的工程落地
-
----
-
-## 😊 情感分析
-
-| 数据集 | 规模 | 商业价值 | 许可证 | 场景 |
-|--------|------|---------|--------|------|
-| **IMDb Reviews** | 5万条 | ⭐⭐⭐⭐ | 研究 | 二分类情感基准 |
-| **Sentiment140** | 160万推文 | ⭐⭐⭐⭐ | 研究 | 社交媒体监控 |
-| **Amazon Reviews (Full)** | 2.3亿条 | ⭐⭐⭐⭐⭐ | 研究 | 产品舆情/推荐 |
-| **Yelp Reviews** | 690万条 | ⭐⭐⭐⭐⭐ | 自定义 | 商家口碑分析 |
-| **SST-2 (Stanford)** | 1.1万句 | ⭐⭐⭐ | 研究 | 细粒度情感 |
-| **GoEmotions (Google)** | 5.8万条/27类情感 | ⭐⭐⭐⭐ | Apache 2.0 ✅ | 多维情感分析 |
+> Focused on task-specific NLP, not LLM training
 
 ---
 
-## 📰 文本分类
+## 😊 Sentiment Analysis
 
-| 数据集 | 规模 | 商业价值 | 场景 |
-|--------|------|---------|------|
-| **AG News** | 12万条/4类 | ⭐⭐⭐⭐ | 新闻分类 |
-| **20 Newsgroups** | 2万条/20类 | ⭐⭐⭐ | 主题分类 |
-| **DBpedia Ontology** | 63万条/14类 | ⭐⭐⭐⭐ | 大规模分类 |
-| **Reuters-21578** | 2.1万条/多标签 | ⭐⭐⭐ | 金融新闻 |
-| **Yahoo Answers** | 140万条/10类 | ⭐⭐⭐⭐ | 问答/社区分类 |
-
----
-
-## ❓ 问答 & 阅读理解
-
-| 数据集 | 规模 | 商业价值 | 场景 |
-|--------|------|---------|------|
-| **SQuAD 2.0** | 15万+问答 | ⭐⭐⭐⭐ | 智能客服/搜索 |
-| **Natural Questions (Google)** | 30万+问答 | ⭐⭐⭐⭐ | 真实搜索问答 |
-| **TriviaQA** | 65万+问答 | ⭐⭐⭐ | 开放域问答 |
-| **HotpotQA** | 11万+问答 | ⭐⭐⭐⭐ | 多跳推理 |
+| Dataset | Scale | License | Use Case |
+|---------|-------|---------|----------|
+| **IMDb Reviews** | 50K reviews | Research | Binary sentiment benchmark |
+| **Sentiment140** | 1.6M tweets | Research | Social media sentiment |
+| **Amazon Reviews (Full)** | 230M+ reviews | Research | Product sentiment / recommendation |
+| **Yelp Reviews** | 6.9M reviews | Custom | Business review analysis |
+| **SST-2 (Stanford)** | 11K sentences | Research | Fine-grained sentiment |
+| **GoEmotions (Google)** | 58K comments / 27 emotions | Apache 2.0 | Multi-dimensional emotion |
 
 ---
 
-## 🏷️ 命名实体识别 (NER)
+## 📰 Text Classification
 
-| 数据集 | 商业价值 | 场景 |
-|--------|---------|------|
-| **CoNLL-2003** | ⭐⭐⭐⭐ | 通用NER基准(人/地/组织) |
-| **OntoNotes 5.0** | ⭐⭐⭐⭐ | 18种实体+共指 |
-| **WNUT-17** | ⭐⭐⭐ | 嘈杂社交文本NER |
-| **CLUENER (中文)** | ⭐⭐⭐⭐ | 中文细粒度NER |
-
-### 💼 商业落地建议
-- **品牌舆情监控**：Amazon Reviews + Sentiment140 → 实时口碑追踪
-- **智能客服**：SQuAD → FAQ自动问答
-- **内容审核**：文本分类模型 → 违规内容过滤
-- **合同/简历解析**：NER模型 → 关键信息抽取
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **AG News** | 120K articles / 4 classes | News classification |
+| **20 Newsgroups** | 20K documents / 20 topics | Topic classification |
+| **DBpedia Ontology** | 630K articles / 14 classes | Large-scale classification |
+| **Reuters-21578** | 21K documents / multi-label | Financial news |
+| **Yahoo Answers** | 1.4M entries / 10 classes | QA / community classification |
 
 ---
 
-[← 返回主页](../README.md)
+## ❓ Question Answering & Reading Comprehension
+
+| Dataset | Scale | Use Case |
+|---------|-------|----------|
+| **SQuAD 2.0** | 150K+ QA pairs | Extractive QA benchmark |
+| **Natural Questions (Google)** | 300K+ QA pairs | Real search QA |
+| **TriviaQA** | 650K+ QA pairs | Open-domain QA |
+| **HotpotQA** | 110K+ QA pairs | Multi-hop reasoning |
+
+---
+
+## 🏷️ Named Entity Recognition (NER)
+
+| Dataset | Use Case |
+|---------|----------|
+| **CoNLL-2003** | General NER benchmark (PER/LOC/ORG) |
+| **OntoNotes 5.0** | 18 entity types + coreference |
+| **WNUT-17** | Noisy social text NER |
+| **CLUENER (Chinese)** | Fine-grained Chinese NER |
+
+---
+
+[← Back to Home](../README.md)
