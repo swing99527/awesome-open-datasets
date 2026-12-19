@@ -11,6 +11,7 @@
 | **CropHarvest** | Global / 90K+ geo-points | Crop type mapping & yield prediction |
 | **IP102** | 75K images / 102 pest classes | Insect pest recognition |
 | **DeepWeeds** | 17K images / 8 weed species | Weed detection in pastures |
+| **[Japan Green Tea Production & Trade](https://github.com/carrabre/japanese-tea-production-data)** | 1926–2026 / 8 CSV & JSON tables (MAFF/MOF, CC BY 4.0) | Agricultural crop time-series, tencha yield & trade analysis |
 
 ---
 

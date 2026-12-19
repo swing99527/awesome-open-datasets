@@ -366,6 +366,7 @@ A curated collection of **300+ open datasets across 23 domains**, each with:
 | **CropHarvest** | Global / 90K+ points | Crop yield prediction |
 | **Recipe1M+** | 1M+ recipes + images | Recipe generation / food retrieval |
 | **IP102** | 75K images / 102 classes | Insect pest recognition |
+| **[Japan Green Tea Production & Trade](https://github.com/carrabre/japanese-tea-production-data)** | 1926–2026 / 8 CSV & JSON tables (CC BY 4.0) | Agricultural time-series & export forecasting |
 
 ---
 
